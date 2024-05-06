@@ -1,5 +1,3 @@
-# 🪛 Parts List 🔩
-
 Btw, the links might breaky break over time ¯\\\_(ツ)\_\_/¯
 
 - [Linear Actuator 75mm 12v](https://www.amazon.com/dp/B09X994MGX)
