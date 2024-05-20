@@ -1,3 +1,5 @@
+<img src="https://github.com/Davis8483/Keurig-Robot/blob/main/Branding/K-Bot_white_fill.png" alt="K-BOT logo" width="250"/>
+
 Btw, the links might breaky break over time ¯\\\_(ツ)\_\_/¯
 
 - [Linear Actuator 75mm 12v](https://www.amazon.com/dp/B09X994MGX)
